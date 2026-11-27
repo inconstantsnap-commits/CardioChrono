@@ -107,3 +107,8 @@ out/                     generated: evidence_report.md, assertions.jsonl
   pxEnrich once the domain layer is agreed; this repo is the domain layer.
 - v0.2 decisions awaiting Dr. Bagchi: primary subtype axis, fibroblast-activation
   marker list, cardio-oncology priority (docs/RULES_DIFF.md §7).
+
+
+## Attribution
+
+This project was initialized from [kalyanidhusia/cardioenrich](https://github.com/kalyanidhusia/cardioenrich), imported with its full commit history on 2026-11-27 (not a GitHub fork). The original code and history remain credited to its author, Kalyani Dhusia. Divergence point: commit fb084fcf88cd24c9d26945ae521c4105a7dba4b0, tagged `v0.0.0-base`. Note: the original repository carries no LICENSE file as of the import date; its terms are being clarified with the author, and no license is asserted here beyond the original author's rights.
