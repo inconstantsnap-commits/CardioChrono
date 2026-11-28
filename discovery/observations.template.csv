@@ -1,0 +1,1 @@
+record_id,candidate_id,evidence_level,study_id,subject_id,field,value,unit,modality,event_time,time_granularity,time_form,relative_to_event_id,valid_start,valid_end,source_availability,public_assertion_availability,clinical_assertion_availability,system_extraction_time,source_url,source_locator,source_version,license,review_status,reviewer,synthetic,notes

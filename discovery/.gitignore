@@ -1,0 +1,10 @@
+runs/
+__pycache__/
+*.pyc
+
+# CDDE local execution artifacts
+runs/
+__pycache__/
+*.pyc
+.env
+.DS_Store
