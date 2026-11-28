@@ -1,0 +1,22 @@
+test_deadline (test_cdde.DiscoveryTests.test_deadline) ... ok
+test_expired_no_requests (test_cdde.DiscoveryTests.test_expired_no_requests) ... ok
+test_local_git (test_cdde.DiscoveryTests.test_local_git) ... ok
+test_missing_email_fails (test_cdde.DiscoveryTests.test_missing_email_fails) ... ok
+test_mocked_error_redacted (test_cdde.DiscoveryTests.test_mocked_error_redacted) ... ok
+test_mocked_run_manifest_and_log (test_cdde.DiscoveryTests.test_mocked_run_manifest_and_log) ... ok
+test_pmc (test_cdde.DiscoveryTests.test_pmc) ... ok
+test_redaction (test_cdde.DiscoveryTests.test_redaction) ... ok
+test_targeted_profile (test_cdde.DiscoveryTests.test_targeted_profile) ... ok
+test_tasks (test_cdde.DiscoveryTests.test_tasks) ... ok
+test_total_hits (test_cdde.DiscoveryTests.test_total_hits) ... ok
+test_zenodo_page_limit (test_cdde.DiscoveryTests.test_zenodo_page_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.206s
+
+OK
+Deadline reached; no requests
+/var/folders/cb/9n4713_d46jchp9z_tc4h0mnjd6mhw/T/tmp2mzv4su8/20261128T043906Z-22221258
+/var/folders/cb/9n4713_d46jchp9z_tc4h0mnjd6mhw/T/tmpsjkc5k6f/20261128T043906Z-439eb397
+Exit status: 0
+Exit status: 0
