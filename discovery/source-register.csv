@@ -1,0 +1,11 @@
+source_id,version,source_url,access_status,role,verification_status,limitation
+MUSIC,1.0.1,https://physionet.org/content/music-sudden-cardiac-death/1.0.1/,open_ODbL,schema_template,access_verified,Inspect subject-info definitions; no bulk ECG download needed
+ZIGONG,1.3,https://physionet.org/content/heart-failure-zigong/1.3/,registration_and_DUA,public_documentation_only,access_verified,No restricted-file acquisition
+MIMIC-IV-DEMO,2.2,https://physionet.org/content/mimic-iv-demo/2.2/,open_ODbL,temporal_schema_template,access_verified,charttime/storetime semantics table-specific; not verified clinical release time
+GSE59867,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE59867,public_metadata,longitudinal_molecular_candidate,repository_description_verified,Patient linkage and clinical measurements require source review
+PXD068395,,https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD068395,public_metadata,nonhuman_comparator,species_verified,Rat; do not assign human patient evidence
+PXD068397,,https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD068397,public_metadata,human_molecular_candidate,species_verified,Inspect sample pairing and file manifest
+PXD068672,,https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD068672,public_metadata,human_molecular_candidate,species_verified,Inspect sample pairing and file manifest
+PXD045677,,https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD045677,public_metadata,molecular_candidate,review_pending,Conflicting cohort counts; do not assert N
+PXD060431,,https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD060431,public_metadata,molecular_candidate,review_pending,Conflicting cohort counts; do not assert N
+PXD018678,,https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD018678,public_metadata,molecular_candidate,review_pending,Inspect accession and file-level metadata
