@@ -1,0 +1,29 @@
+name: CardioChrono discovery
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: cdde-discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '17 */3 * * *' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python discovery/search.py
+        env:
+          CDDE_EMAIL: ${{ secrets.CDDE_EMAIL }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cdde-${{ github.run_id }}-${{ github.run_attempt }}
+          path: discovery/runs/
+          if-no-files-found: ignore
+          retention-days: 30
