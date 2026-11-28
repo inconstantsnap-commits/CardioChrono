@@ -1,0 +1,11 @@
+name: cardiochrono-cdde
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+  - genomedk
+  - ambermd
+  - salilab
+dependencies:
+  - python=3.11
+prefix: /Users/dhusiakalyani/miniconda3/envs/cardiochrono-cdde

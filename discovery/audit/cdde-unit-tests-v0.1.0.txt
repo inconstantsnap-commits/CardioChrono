@@ -1,0 +1,9 @@
+test_deadline (test_cdde.DiscoveryTests.test_deadline) ... ok
+test_pmc (test_cdde.DiscoveryTests.test_pmc) ... ok
+test_tasks (test_cdde.DiscoveryTests.test_tasks) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+Exit status: 0
