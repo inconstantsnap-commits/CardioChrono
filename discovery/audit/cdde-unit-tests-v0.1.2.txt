@@ -1,0 +1,35 @@
+test_deadline (test_cdde.DiscoveryTests.test_deadline) ... ok
+test_expired_no_requests (test_cdde.DiscoveryTests.test_expired_no_requests) ... ok
+test_local_git (test_cdde.DiscoveryTests.test_local_git) ... ok
+test_missing_email_fails (test_cdde.DiscoveryTests.test_missing_email_fails) ... ok
+test_mocked_error_redacted (test_cdde.DiscoveryTests.test_mocked_error_redacted) ... ok
+test_mocked_run_manifest_and_log (test_cdde.DiscoveryTests.test_mocked_run_manifest_and_log) ... ok
+test_pmc (test_cdde.DiscoveryTests.test_pmc) ... ok
+test_redaction (test_cdde.DiscoveryTests.test_redaction) ... ok
+test_targeted_profile (test_cdde.DiscoveryTests.test_targeted_profile) ... ok
+test_tasks (test_cdde.DiscoveryTests.test_tasks) ... ok
+test_total_hits (test_cdde.DiscoveryTests.test_total_hits) ... ok
+test_zenodo_page_limit (test_cdde.DiscoveryTests.test_zenodo_page_limit) ... ok
+test_geo_error_response (test_cdde_v012.MetadataRepairTests.test_geo_error_response) ... ok
+test_geo_exact_miss_not_success (test_cdde_v012.MetadataRepairTests.test_geo_exact_miss_not_success) ... ok
+test_geo_exact_query_has_series_filter (test_cdde_v012.MetadataRepairTests.test_geo_exact_query_has_series_filter) ... ok
+test_geo_exact_resolution_and_nonseries (test_cdde_v012.MetadataRepairTests.test_geo_exact_resolution_and_nonseries) ... ok
+test_geo_missing_fields (test_cdde_v012.MetadataRepairTests.test_geo_missing_fields) ... ok
+test_geo_partial_resolution_provenance (test_cdde_v012.MetadataRepairTests.test_geo_partial_resolution_provenance) ... ok
+test_geo_summary_url (test_cdde_v012.MetadataRepairTests.test_geo_summary_url) ... ok
+test_geo_zero_broad_no_summary (test_cdde_v012.MetadataRepairTests.test_geo_zero_broad_no_summary) ... ok
+test_zenodo_doi_fallback (test_cdde_v012.MetadataRepairTests.test_zenodo_doi_fallback) ... ok
+test_zenodo_link_fields (test_cdde_v012.MetadataRepairTests.test_zenodo_link_fields) ... ok
+test_zenodo_record_fallback (test_cdde_v012.MetadataRepairTests.test_zenodo_record_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.529s
+
+OK
+Deadline reached; no requests
+/var/folders/cb/9n4713_d46jchp9z_tc4h0mnjd6mhw/T/tmpx90n53hl/20261129T050200Z-e7119721
+/var/folders/cb/9n4713_d46jchp9z_tc4h0mnjd6mhw/T/tmp6tpgmco3/20261129T050200Z-ca5b570d
+/var/folders/cb/9n4713_d46jchp9z_tc4h0mnjd6mhw/T/tmp1gpexq7b/20261129T050200Z-e7a549ae
+/var/folders/cb/9n4713_d46jchp9z_tc4h0mnjd6mhw/T/tmpfimrwmdu/20261129T050200Z-b83b3059
+/var/folders/cb/9n4713_d46jchp9z_tc4h0mnjd6mhw/T/tmp00xnppw1/20261129T050200Z-695e9234
+Exit status: 0

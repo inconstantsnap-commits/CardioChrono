@@ -1,0 +1,11 @@
+{
+  "n_scored": 32,
+  "n_skipped": 0,
+  "accuracy": 1.0,
+  "false_assertion_rate": 0.0,
+  "missed_value_rate": 0.0,
+  "scope_error_rate": 0.0,
+  "correct_abstention_rate": 1.0,
+  "failures": []
+}
+Exit status: 0

@@ -1,0 +1,24 @@
+test_cardiac_without_disease_abstains (test_cardioenrich.TestAbstentionSemantics.test_cardiac_without_disease_abstains) ... ok
+test_every_field_always_answered (test_cardioenrich.TestAbstentionSemantics.test_every_field_always_answered) ... ok
+test_keyword_only_disease_abstains (test_cardioenrich.TestAbstentionSemantics.test_keyword_only_disease_abstains) ... ok
+test_provenance_on_every_asserted_value (test_cardioenrich.TestAbstentionSemantics.test_provenance_on_every_asserted_value) ... ok
+test_bands (test_cardioenrich.TestD1EfDerivation.test_bands) ... ok
+test_comparators_conservative (test_cardioenrich.TestD1EfDerivation.test_comparators_conservative) ... ok
+test_ef_with_hf_context_asserts (test_cardioenrich.TestD1EfDerivation.test_ef_with_hf_context_asserts) ... ok
+test_normal_ef_without_hf_context_abstains (test_cardioenrich.TestD1EfDerivation.test_normal_ef_without_hf_context_abstains)
+A preserved EF alone is NOT HFpEF — the D1 guard. ... ok
+test_cardiomyopathy_study_does_not_imply_failing (test_cardioenrich.TestD2DonorStatus.test_cardiomyopathy_study_does_not_imply_failing) ... ok
+test_explicit_failing (test_cardioenrich.TestD2DonorStatus.test_explicit_failing) ... ok
+test_failing_vs_nonfailing_is_mixed (test_cardioenrich.TestD2DonorStatus.test_failing_vs_nonfailing_is_mixed) ... ok
+test_conflicting_subtype_does_not_propagate (test_cardioenrich.TestD3Propagation.test_conflicting_subtype_does_not_propagate) ... ok
+test_hfpef_implies_heart_failure (test_cardioenrich.TestD3Propagation.test_hfpef_implies_heart_failure) ... ok
+test_term_and_ef_agree (test_cardioenrich.TestD4Conflict.test_term_and_ef_agree) ... ok
+test_term_vs_ef_conflict (test_cardioenrich.TestD4Conflict.test_term_vs_ef_conflict) ... ok
+test_ipsc_human_word_is_not_a_conflict (test_cardioenrich.TestD5OrganismConflict.test_ipsc_human_word_is_not_a_conflict) ... ok
+test_species_vs_keyword_conflict (test_cardioenrich.TestD5OrganismConflict.test_species_vs_keyword_conflict) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.009s
+
+OK
+Exit status: 0
