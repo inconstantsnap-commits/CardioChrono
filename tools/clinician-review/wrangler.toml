@@ -1,0 +1,13 @@
+name = "cardiochrono-clinician-review"
+main = "src/worker.mjs"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[vars]
+COLLECTION_ENABLED = "false"
+DATA_REPO = ""
+REVIEW_CONTACT = ""
+RETENTION_NOTICE = ""
+
+[observability]
+enabled = false

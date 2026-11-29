@@ -1,0 +1,2 @@
+import http from 'node:http';import {handle} from '../src/worker.mjs';
+const server=http.createServer(async(req,res)=>{const r=await handle(new Request('http://localhost:8787'+req.url,{method:req.method}),{COLLECTION_ENABLED:'false'});res.writeHead(r.status,Object.fromEntries(r.headers));res.end(await r.text())});server.listen(8787,'127.0.0.1',()=>console.log('Preview only: http://localhost:8787 (no submissions or network writes)'));
