@@ -18,10 +18,22 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python -m unittest discover -s tests -p test_cdde.py -v
-      - run: python discovery/search.py
+      - run: python -m unittest discover -s tests -p "test_cdde*.py" -v
+      - name: Acquire baseline and targeted metadata
+        run: |
+          python discovery/search.py --profile baseline --out discovery/runs/baseline
+          python discovery/search.py --profile targeted --out discovery/runs/targeted
         env:
           CDDE_EMAIL: ${{ secrets.CDDE_EMAIL }}
+      - name: Audit acquisition files before artifact upload
+        env:
+          CDDE_EMAIL: ${{ secrets.CDDE_EMAIL }}
+        run: |
+          if [ -d discovery/runs ]; then
+            while IFS= read -r -d '' manifest; do
+              python discovery/scripts/audit_run.py "$(dirname "$manifest")" || exit 1
+            done < <(find discovery/runs -name manifest.json -print0)
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: cdde-${{ github.run_id }}-${{ github.run_attempt }}
