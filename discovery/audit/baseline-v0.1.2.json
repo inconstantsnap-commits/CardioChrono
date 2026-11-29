@@ -1,0 +1,35 @@
+{
+  "run_id": "20261129T045703Z-a3e4ac9f",
+  "version": "0.1.2",
+  "profile": "baseline",
+  "git_commit": "c128e24740d5d0f1c18af4fdbc628673ac0c3e27",
+  "git_worktree_dirty": true,
+  "checksums": {
+    "candidates.csv": true,
+    "search_log.jsonl": true
+  },
+  "candidate_rows": 991,
+  "unique_candidate_ids": 939,
+  "queries": 31,
+  "planned_queries": 31,
+  "failed_queries": 0,
+  "request_status_by_source": {
+    "datacite:ok": 5,
+    "europe_pmc:ok": 5,
+    "geo:ok": 5,
+    "pride:ok": 6,
+    "trials:ok": 5,
+    "zenodo:ok": 5
+  },
+  "configured_email_checked": true,
+  "configured_email_found": false,
+  "credential_query_parameter_found": false,
+  "coverage": "first page only; no claim of exhaustion",
+  "http_attempts": 31,
+  "http_attempts_with_json": 31,
+  "geo_resolution": {},
+  "geo_exact_accession_found": false,
+  "missing_source_url_by_source": {},
+  "missing_title_by_source": {},
+  "integrity_pass": true
+}

@@ -20,7 +20,7 @@ class DiscoveryTests(unittest.TestCase):
    if source=='zenodo': self.assertEqual(parse_qs(urlsplit(u).query)['size'],['25'])
  def test_targeted_profile(self):
   t=list(s.tasks('targeted')); self.assertEqual(len(t),11)
-  self.assertIn(('pride','PXD068672'),[(a,b) for a,b,_ in t]); self.assertIn(('geo','GSE59867[ACCN]'),[(a,b) for a,b,_ in t])
+  self.assertIn(('pride','PXD068672'),[(a,b) for a,b,_ in t]); self.assertIn(('geo',s.GEO_EXACT_QUERY),[(a,b) for a,b,_ in t])
  def test_redaction(self):
   with patch.dict(os.environ,{'CDDE_EMAIL':'test+tag@example.invalid'}):
    u=s.geo_url('HF'); self.assertIn('email=',u); self.assertNotIn('email=',s.safe_url(u)); self.assertNotIn('example.invalid',s.redact(u))
@@ -39,8 +39,8 @@ class DiscoveryTests(unittest.TestCase):
    s.run(Path('/unused')); req.assert_not_called()
  def test_mocked_run_manifest_and_log(self):
   with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,{'CDDE_EMAIL':'test+tag@example.invalid'}),patch.object(s,'DEADLINE',s.now()+timedelta(hours=1)),patch.object(s,'sleep_bounded'),patch.object(s,'tasks',return_value=[('geo','HF',s.url('https://example.invalid',email='test+tag@example.invalid'))]),patch.object(s.ur,'urlopen') as req:
-   req.return_value.__enter__.return_value.read.return_value=b'{"esearchresult":{"count":"1","idlist":["123"]}}'
-   s.run(Path(tmp)); folder=next(Path(tmp).iterdir()); m=json.loads((folder/'manifest.json').read_text()); log=(folder/'search_log.jsonl').read_text(); self.assertNotIn('example.invalid%40',log); self.assertNotIn('email=',log); self.assertNotIn('test+tag',log); self.assertEqual(m['candidate_rows'],1); self.assertEqual(m['version'],'0.1.1'); self.assertEqual(m['files']['search_log.jsonl'],s.digest((folder/'search_log.jsonl').read_bytes()));self.assertEqual(m['executed_queries'],1);self.assertTrue(audit(folder)['integrity_pass']);(folder/'candidates.csv').write_text('tampered');self.assertFalse(audit(folder)['integrity_pass'])
+   req.return_value.__enter__.return_value.read.side_effect=[b'{"esearchresult":{"count":"1","idlist":["123"]}}', b'{"result":{"uids":["123"],"123":{"accession":"GSE59867","title":"HF","taxon":"Homo sapiens"}}}']
+   s.run(Path(tmp)); folder=next(Path(tmp).iterdir()); m=json.loads((folder/'manifest.json').read_text()); log=(folder/'search_log.jsonl').read_text(); self.assertNotIn('example.invalid%40',log); self.assertNotIn('email=',log); self.assertNotIn('test+tag',log); self.assertEqual(m['candidate_rows'],1); self.assertEqual(m['version'],'0.1.2'); self.assertEqual(m['files']['search_log.jsonl'],s.digest((folder/'search_log.jsonl').read_bytes()));self.assertEqual(m['executed_queries'],1);self.assertEqual(m['http_attempts'],2);self.assertTrue(audit(folder)['geo_exact_accession_found']);self.assertTrue(audit(folder)['integrity_pass']);(folder/'candidates.csv').write_text('tampered');self.assertFalse(audit(folder)['integrity_pass'])
  def test_mocked_error_redacted(self):
   with tempfile.TemporaryDirectory() as tmp,patch.dict(os.environ,{'CDDE_EMAIL':'test+tag@example.invalid'}),patch.object(s,'DEADLINE',s.now()+timedelta(hours=1)),patch.object(s,'sleep_bounded'),patch.object(s,'tasks',return_value=[('geo','HF','https://example.invalid')]),patch.object(s.ur,'urlopen',side_effect=ValueError('test+tag@example.invalid')):
    s.run(Path(tmp)); log=(next(Path(tmp).iterdir())/'search_log.jsonl').read_text();self.assertNotIn('test+tag',log);self.assertIn('[REDACTED]',log)
