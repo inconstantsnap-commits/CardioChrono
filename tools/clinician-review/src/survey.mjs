@@ -1,7 +1,7 @@
 export default {
   "id": "cardiochrono-clinician-review",
-  "version": "0.1.0-draft",
-  "title": "CardioChrono | Clinical review",
+  "version": "0.1.1",
+  "title": "CardioChrono — Clinical Expert Consultation (v0.1.1)",
   "references": {
     "UHF21": {
       "label": "Universal Definition of Heart Failure (2021)",
@@ -58,8 +58,12 @@ export default {
               "label": "HF is ruled out"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -84,8 +88,12 @@ export default {
               "label": "HFpEF"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -107,11 +115,15 @@ export default {
             },
             {
               "id": "C",
-              "label": "The definition cannot distinguish this pattern"
+              "label": "Additional clinical information is required to apply this definition to the stated trajectory."
+            },
+            {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
             },
             {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -133,11 +145,15 @@ export default {
             },
             {
               "id": "C",
-              "label": "Only if a third EF measurement exceeds 50%"
+              "label": "Additional clinical information is required to apply this definition to the stated trajectory."
+            },
+            {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
             },
             {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -151,19 +167,23 @@ export default {
           "options": [
             {
               "id": "A",
-              "label": "The earlier HFrEF observation was necessarily incorrect"
+              "label": "Classify only the latest EF category and omit the longitudinal phenotype"
             },
             {
               "id": "B",
-              "label": "HFpEF replaces all prior HF history"
+              "label": "The supplied evidence is insufficient to assign a longitudinal phenotype."
             },
             {
               "id": "C",
               "label": "HFimpEF criteria are met; prior reduced EF remains part of the history"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -175,7 +195,7 @@ export default {
     },
     {
       "title": "Timing, progression and revision",
-      "intro": "Assume a hypothetical HF-001 timeline: established HF; Jan 10 echo EF 32%, report Jan 11; Apr 10 echo EF 44%, report Apr 20; Jun 10 echo EF 52%, report Jun 11. Treat these dates as exact illustrative days. Questions specify the query cutoff.",
+      "intro": "Assume established heart failure before the first observation. Jan 10: echocardiography LVEF 32%, report available Jan 11; Apr 10: LVEF 44%, report available Apr 20; Jun 10: LVEF 52%, report available Jun 11. These are illustrative dates. Assume the reports are the only source of these measurements for the treating team. Apply the explicitly named guideline as a fixed framework for this exercise.",
       "references": [
         "UHF21",
         "AHA22"
@@ -198,8 +218,12 @@ export default {
               "label": "The June measurement, if it is known retrospectively"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -224,8 +248,12 @@ export default {
               "label": "No improvement can be assessed"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -250,8 +278,12 @@ export default {
               "label": "EF observation documented; earlier HF status unknown"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -276,8 +308,12 @@ export default {
               "label": "Automatically use the higher value"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -287,7 +323,7 @@ export default {
         },
         {
           "id": "TM05",
-          "prompt": "A source corrects an erroneous EF report on May 1. What is the appropriate treatment of a historical clinical query with knowledge cutoff Apr 30?",
+          "prompt": "An EF report available before Apr 30 is corrected on May 1. When reconstructing what the clinical team could have known on Apr 30 (rather than assessing the earlier event using today's corrected evidence), how should the system handle the two report versions?",
           "options": [
             {
               "id": "A",
@@ -302,8 +338,12 @@ export default {
               "label": "Treat the correction as biological disease progression"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -315,7 +355,7 @@ export default {
     },
     {
       "title": "Cardio-oncology transfer scenario",
-      "intro": "Hypothetical SYN-001 draft: Day −2 BNP 80 pg/mL; Day 0 carfilzomib prescription; Day 14 BNP 320 pg/mL; Day 21 troponin 0.012 ng/mL (12 ng/L), report Day 22; Day 35 ECG-documented AF, confirmation Day 36; Day 42 LVEF 55%, report Day 44. These values and delays are proposed review parameters, not measured clinical turnaround times.",
+      "intro": "Hypothetical SYN-001: BNP 80 pg/mL measured Day −2, available Day −1; carfilzomib prescribed Day 0, administration not documented unless explicitly stated; BNP 320 pg/mL measured Day 14, available Day 15; troponin 0.012 ng/mL (12 ng/L) measured Day 21, available Day 22; ECG recording during an arrhythmia episode Day 35, clinician interpretation confirmed Day 36; echocardiography LVEF 55% measured Day 42, available Day 44. These values and delays are proposed research parameters, not measured clinical turnaround times.",
       "references": [
         "ESC22",
         "AF23",
@@ -340,8 +380,12 @@ export default {
               "label": "The rise warrants assessment; HF is not established or excluded by this alone"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -366,8 +410,12 @@ export default {
               "label": "Yes, the value is normal across all assays"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -377,23 +425,27 @@ export default {
         },
         {
           "id": "CO03",
-          "prompt": "A clinician confirms AF on ECG on Day 36; the episode is reported to last two hours and terminate spontaneously. Is the proposed description of a paroxysmal AF episode clinically reasonable, assuming the stated documentation?",
+          "prompt": "On Day 35 an ECG records an approximately two-hour intermittent arrhythmia episode that terminates spontaneously. On Day 36 a clinician visually interprets the ECG and confirms atrial fibrillation. Which description is most appropriate, assuming the stated documentation?",
           "options": [
             {
               "id": "A",
-              "label": "No, AF must last at least 24 hours"
+              "label": "Persistent AF"
             },
             {
               "id": "B",
-              "label": "Yes, as an illustrative episode; onset and confirmation remain distinct"
+              "label": "Paroxysmal AF; recording and confirmation times should be recorded separately"
             },
             {
               "id": "C",
-              "label": "No, spontaneous termination excludes AF"
+              "label": "AF confirmed, but its temporal pattern cannot be classified from the supplied episode history."
+            },
+            {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
             },
             {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -418,8 +470,12 @@ export default {
               "label": "Preserved EF; HFpEF is not established from EF alone"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -444,8 +500,12 @@ export default {
               "label": "Drug exposure definitely never occurred"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -467,7 +527,7 @@ export default {
       "questions": [
         {
           "id": "EP01",
-          "prompt": "At admission (Day 56), HF confirmation, HF-directed treatment and completed length of stay are not yet documented. Can the complete adjudicated HF hospitalization endpoint be established?",
+          "prompt": "At the unplanned admission on Day 56, HF diagnosis, supporting symptoms/findings, HF-specific treatment and the required stay duration are not yet established in the available record. Can the complete HF hospitalization endpoint under the named Hicks et al. framework be established at this cutoff?",
           "options": [
             {
               "id": "A",
@@ -479,11 +539,15 @@ export default {
             },
             {
               "id": "C",
-              "label": "No; all hospitalizations must be elective"
+              "label": "Yes, if HF is suspected even without the remaining endpoint evidence."
+            },
+            {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
             },
             {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -493,23 +557,27 @@ export default {
         },
         {
           "id": "EP02",
-          "prompt": "By Day 59, unplanned admission, a documented HF diagnosis, relevant symptoms/signs, HF-directed treatment and a stay over 24 hours are all documented. Is this an appropriate proposed HF hospitalization endpoint fixture, subject to the exact published definition?",
+          "prompt": "By Day 59 the record documents an unplanned admission with HF as the primary diagnosis, new or worsening dyspnea, pulmonary crackles and peripheral edema, chest imaging showing pulmonary congestion, initiation of intravenous diuretic treatment for HF, and a hospital stay exceeding 24 hours. Under the Hicks et al. endpoint definition, is this sufficient for a proposed HF hospitalization test scenario?",
           "options": [
             {
               "id": "A",
-              "label": "Yes, clinically plausible for adjudication under the specified endpoint framework"
+              "label": "Yes, the documented elements support the endpoint"
             },
             {
               "id": "B",
-              "label": "No, HF hospitalization always requires LVEF ≤40%"
+              "label": "No, additional LVEF evidence is required"
             },
             {
               "id": "C",
-              "label": "No, discharge must precede diagnosis"
+              "label": "No, further endpoint evidence is required (please specify if possible)."
+            },
+            {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
             },
             {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -519,23 +587,27 @@ export default {
         },
         {
           "id": "EP03",
-          "prompt": "AF occurs after carfilzomib in the hypothetical scenario. Does the sequence alone establish drug causation?",
+          "prompt": "For this question only, assume that carfilzomib administration on Day 0 is independently documented. AF is confirmed subsequently. Does temporal sequence alone establish drug causation?",
           "options": [
             {
               "id": "A",
-              "label": "Yes, temporal order is sufficient"
+              "label": "Yes, confirmed administration followed by AF establishes causation"
             },
             {
               "id": "B",
-              "label": "Yes, if AF ends spontaneously"
+              "label": "The temporal relationship is compatible with a possible association but does not establish causation"
             },
             {
               "id": "C",
-              "label": "No; causality needs additional assessment and evidence"
+              "label": "The sequence excludes a drug-related association."
+            },
+            {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
             },
             {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -560,8 +632,12 @@ export default {
               "label": "Event date as the clinical release date"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",
@@ -571,7 +647,7 @@ export default {
         },
         {
           "id": "EP05",
-          "prompt": "Considering the supplied proposed SYN-001 measurements and event sequence, how would you assess overall clinical plausibility as a reasoning-test scenario (not a claim of causation or a real case)?",
+          "prompt": "Considering the proposed SYN-001 measurements and timeline, including the hospitalization vignette, how plausible is the sequence as a research test scenario, allowing for missing clinical information? Do not assume that prescription proves administration or that temporal sequence proves causation.",
           "options": [
             {
               "id": "A",
@@ -586,8 +662,12 @@ export default {
               "label": "Not clinically plausible as stated"
             },
             {
+              "id": "N",
+              "label": "None of the listed interpretations is adequate (optional comment)"
+            },
+            {
               "id": "U",
-              "label": "Unsure / insufficient information to judge"
+              "label": "Unsure how to interpret the question"
             },
             {
               "id": "X",

@@ -129,3 +129,9 @@ Set `COLLECTION_ENABLED = "false"` and redeploy; revoke token. Confirm endpoint 
 - `docs/REVIEW-PROTOCOL.md`, `docs/VERIFIED-CASE-CARD.md`, `docs/ADJUDICATION.template.csv`, `docs/INVITATION.md`: review workflow and handoff.
 
 Known limits: no real case summaries yet; clinical wording/references require human confirmation; no external provider deployment, verified identity or institutional approval; shared code not full authentication; no built-in rate limiter; no formal security audit. No patient data or clinical decision use.
+
+---
+
+## Status note — v0.1.1 (2026-12-01)
+
+The custom deployment described in this document is **disabled** (`COLLECTION_ENABLED=false`) and is superseded for the clinical expert consultation by the live Google Form "CardioChrono — Clinical Expert Consultation (v0.1.1)" under Zac's account, per his 2026-12-01 direction and the jointly agreed consultation scope recorded in `docs/REVIEW-PROTOCOL.md` (v0.1.1 addendum). Do not enable collection in this deployment. The questionnaire content itself is frozen at v0.1.1 in `docs/questionnaire.json` and `src/survey.mjs`.

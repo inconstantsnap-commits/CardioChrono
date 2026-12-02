@@ -14,3 +14,14 @@ Related issues: #35 (clinical validation protocol), #26–27 (guideline register
 3. Maintain a per-question disposition (accepted / revise / unresolved / out of scope), source rule/version, reviewer receipt IDs, rationale, adjudicator/date, approved question/answer version. Record approval separately from collected response. Lock final reference answers before model evaluation, preserve earlier versions.
 4. The survey is not sufficient to close #16. Human source reviewers must independently confirm original published observations, subject linkage, modality, units, temporal anchors, and reuse authorization. Clinician can review concise, verified case cards rather than full publications: see template in `VERIFIED-CASE-CARD.md`. When ready, add a versioned follow-up module with 5 questions per case, or send a separate brief form. Do not put actual case facts in a public repo before approval. Review exact clinical facts, not only generic vignettes.
 5. Close #35 only after the protocol is approved and each clinical parameter has a documented review status. Keep #15 and #16 open until source/reuse and clinical adjudication gates are met. No synthetic benchmark generation prior to discovery decision/spec lock.
+
+---
+
+## Addendum — v0.1.1 (2026-12-01)
+
+- The consultation instrument is frozen at **v0.1.1** ("CardioChrono — Clinical Expert Consultation (v0.1.1)"), incorporating the targeted corrections from the AI-assisted cross-review posted on PR #43 (2026-12-01). That review was technical/editorial; it is not independent clinician sign-off.
+- **Collection channel (jointly agreed scope/storage):** by Zac's direction on 2026-12-01, collection runs through a Google Form under Zac's Google account, with responses written to a restricted linked spreadsheet (access limited to the study team; no public raw responses or identities). The custom Cloudflare/private-repository deployment in INSTRUCTIONS.md is **disabled and superseded** for this consultation; its collection flag remains off.
+- **Institutional determination:** a determination on whether this expert consultation constitutes human-subjects research is still to be formalized with the institution. This addendum records the data-handling basis actually in use (invited independent specialists only, no public link, restricted Sheet, no patient information); it does not assert institutional clearance.
+- Only the reviewer's name and professional email are required fields; all other profile fields and all questions are optional. Declining public acknowledgement does not prevent submission.
+- An exact item-ID/option-ID mapping to the Google Sheet headers is archived at `docs/sheet-mapping-v0.1.1.md`. Dummy test submissions are excluded and deleted from the response Sheet; draft-version responses are never merged with final-version responses.
+- Issue #35 remains open pending clinician input and adjudication.
