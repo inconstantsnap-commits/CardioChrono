@@ -1,6 +1,11 @@
 # CardioChrono — Clinical Expert Consultation (v0.1.1): item/option → Google Sheet header mapping
 
-Frozen 2026-12-01. The Google Form's question titles are the Sheet headers (Form Responses 1). Profile headers precede question headers after the Timestamp column.
+Frozen 2026-12-01. Note (verified against the live Sheet, 2026-12-01): the response Sheet carries one legacy empty column, "Years of clinical experience" (column F), inherited from the v0.1.0 draft structure. The field was removed in v0.1.1 and no v0.1.1 response will populate that column; it is not part of the v0.1.1 instrument. All other headers below were read directly from the Sheet after the end-to-end dummy test and match the frozen v0.1.1 stems.
+
+Live form (v0.1.1): https://docs.google.com/forms/d/e/1FAIpQLSdwP04LkUwjJULnKxq8Jli2i6FuMEXVjl9KoTXb0XdtXZC1bQ/viewform
+Response Sheet: https://docs.google.com/spreadsheets/d/1oqy9Ugul-OWVcSmuzTuH-N_DqSutdpDadaaPbQwuzzM/edit
+The v0.1.0 draft form is closed; its single response (R. Bagchi, UAMS) is preserved unmerged in the original form and its own Sheet.
+ The Google Form's question titles are the Sheet headers (Form Responses 1). Profile headers precede question headers after the Timestamp column.
 
 ## Profile fields (Sheet headers, in order)
 - Timestamp
