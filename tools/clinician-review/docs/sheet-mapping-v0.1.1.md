@@ -2,9 +2,9 @@
 
 Frozen 2026-12-01. Note (verified against the live Sheet, 2026-12-01): the response Sheet carries one legacy empty column, "Years of clinical experience" (column F), inherited from the v0.1.0 draft structure. The field was removed in v0.1.1 and no v0.1.1 response will populate that column; it is not part of the v0.1.1 instrument. All other headers below were read directly from the Sheet after the end-to-end dummy test and match the frozen v0.1.1 stems.
 
-Live form (v0.1.1): https://docs.google.com/forms/d/e/1FAIpQLSdwP04LkUwjJULnKxq8Jli2i6FuMEXVjl9KoTXb0XdtXZC1bQ/viewform
-Response Sheet: https://docs.google.com/spreadsheets/d/1oqy9Ugul-OWVcSmuzTuH-N_DqSutdpDadaaPbQwuzzM/edit
-The v0.1.0 draft form is closed; its single response (R. Bagchi, UAMS) is preserved unmerged in the original form and its own Sheet.
+Live form (v0.1.1, edited in place per Zac's 2026-12-02 direction): https://docs.google.com/forms/d/e/1FAIpQLSfXAyEycBiEU9SO1QyqaVB37nOX4DFCX6MAcKYoj30p6bcJfA/viewform
+Response Sheet: https://docs.google.com/spreadsheets/d/1mmiNhYGdib9LZKkpNOPvf2NvGqhS7F8ur0QUlHdzLww/edit
+VERSION NOTE: this Sheet's first response (R. Bagchi, UAMS, 2026-12-01) was answered under the v0.1.0 draft wording, before the v0.1.1 edits were applied in place; all later responses are v0.1.1. Do not pool her row with v0.1.1 rows without noting the version difference. A v0.1.1 duplicate form built 2026-12-01 was closed unused (0 responses) and superseded by this in-place route.
  The Google Form's question titles are the Sheet headers (Form Responses 1). Profile headers precede question headers after the Timestamp column.
 
 ## Profile fields (Sheet headers, in order)
